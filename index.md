@@ -2,7 +2,7 @@
 
 **Last updated:** December 27, 2026
 
-The Tergar Sangha app is published by Migmar Lama. This policy explains what happens to your information when you use the app.
+This policy explains what happens to your information when you use the Tergar Sangha app.
 
 ## In short
 
